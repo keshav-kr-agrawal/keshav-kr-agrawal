@@ -7,23 +7,33 @@ I'm in my third year of CSE at Bangalore Institute of Technology. I build AI pro
 
 ## 01 · What I ship
 
-| Build | What it is |
-|:--|:--|
-| [**EditsEasy**](https://editseasy.com) | An AI-directed video editor. Your raw take in, an After Effects-grade edit out, directed by the AI you already use. |
-| [**HIKAT**](https://hikat.xyz) | The shelf where the smaller builds live: business tools, dashboards and dev utilities, all live. |
-| [**Sparsh Mukthi**](https://sparsh-mukthi.vercel.app) | Hands-free control of a computer. Hand gestures and voice stand in for the keyboard and mouse, built for people who can't use either. |
-| [**Dragon Tank**](https://dragontank-nbza.vercel.app) | A pitch room that fights back. Six AI mentors cross-examine a student's project and score it against a fixed rubric. |
+<table>
+<tr>
+<td width="150" valign="top"><a href="https://editseasy.com"><strong>EditsEasy</strong></a></td>
+<td>An AI-directed video editor. Your raw take in, an After Effects-grade edit out, directed by the AI you already use.</td>
+</tr>
+<tr>
+<td width="150" valign="top"><a href="https://hikat.xyz"><strong>HIKAT</strong></a></td>
+<td>The shelf where the smaller builds live: business tools, dashboards and dev utilities, all live.</td>
+</tr>
+<tr>
+<td width="150" valign="top"><a href="https://sparsh-mukthi.vercel.app"><strong>Sparsh Mukthi</strong></a></td>
+<td>Hands-free control of a computer. Hand gestures and voice stand in for the keyboard and mouse, built for people who can't use either.</td>
+</tr>
+<tr>
+<td width="150" valign="top"><a href="https://dragontank-nbza.vercel.app"><strong>Dragon Tank</strong></a></td>
+<td>A pitch room that fights back. Six AI mentors cross-examine a student's project and score it against a fixed rubric.</td>
+</tr>
+</table>
 
 ## 02 · The record
 
 20 wins, 11 of them hackathons, by my own count. The ones with a story behind them:
 
-| Result | Where |
-|:--|:--|
-| **wHACKiest 2026** | MCP Track winners at MSRIT with Codekrafters. EditsEasy went live on that stage. |
-| **Aventus 3.0** | Champions at DSCE with Codekrafters. |
-| **Google Maps Platform** | An award for Navi Meet. |
-| **Fidelity** | SDE intern, 2027. |
+- **wHACKiest 2026**, MCP Track winners at MSRIT with Codekrafters. EditsEasy went live on that stage.
+- **Aventus 3.0**, champions at DSCE with Codekrafters.
+- **Google Maps Platform**, an award for Navi Meet.
+- **Fidelity**, SDE intern, 2027.
 
 ## 03 · Mentoring
 
