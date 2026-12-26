@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t d">
+<title id="t">Keshav Kumar Agrawal</title>
+<desc id="d">Third-year CSE at Bangalore Institute of Technology, Bengaluru. 20 wins, 11 of them hackathons. Builds EditsEasy, an AI video editor. Competes as team Codekrafters.</desc>
+<defs><style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
+.m{font-size:13.5px;letter-spacing:2.4px;fill:#6F6350}
+.name{font-size:120px;letter-spacing:-3.4px;fill:#17130E}
+.lede{font-size:30px;font-style:italic;letter-spacing:.1px;fill:#443A2E}
+.num{font-size:46px;letter-spacing:-1.2px;fill:#17130E}
+.lab{font-size:12.5px;letter-spacing:2.6px;fill:#6F6350}
+@keyframes draw{from{stroke-dashoffset:88}to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.bar{stroke-dasharray:88;animation:draw 720ms cubic-bezier(.2,.7,.2,1) 120ms both}
+.r1{animation:rise 520ms ease-out 380ms both}
+.r2{animation:rise 520ms ease-out 470ms both}
+.r3{animation:rise 520ms ease-out 560ms both}
+@media (prefers-reduced-motion:reduce){.bar,.r1,.r2,.r3{animation:none}}
+</style></defs>
+<rect width="1200" height="480" fill="#F6F2E9"/>
+<text class="mono m" x="64" y="52">THIRD-YEAR CSE &#183; BANGALORE INSTITUTE OF TECHNOLOGY</text>
+<text class="mono m" x="1136" y="52" text-anchor="end">BENGALURU, IN</text>
+<line x1="64" y1="70" x2="1136" y2="70" stroke="#D5CBB6" stroke-width="1"/>
+<text class="serif name" x="64" y="208">Keshav <tspan font-style="italic">Agrawal</tspan></text>
+<line class="bar" x1="64" y1="236" x2="152" y2="236" stroke="#B23A1F" stroke-width="3"/>
+<text class="serif lede" x="64" y="294">I build AI products and take them to the stage.</text>
+<text class="serif lede" x="64" y="330">EditsEasy today, a new deadline tomorrow.</text>
+<line x1="64" y1="374" x2="1136" y2="374" stroke="#D5CBB6" stroke-width="1"/>
+<g class="r1">
+<text class="mono lab" x="64" y="404" text-anchor="start">WINS</text>
+<text class="serif num" x="64" y="446" text-anchor="start">20</text>
+</g>
+<g class="r2">
+<text class="mono lab" x="517" y="404" text-anchor="start">HACKATHONS</text>
+<text class="serif num" x="517" y="446" text-anchor="start">11</text>
+</g>
+<g class="r3">
+<text class="mono lab" x="1136" y="404" text-anchor="end">PRODUCT LIVE</text>
+<text class="serif num" x="1136" y="446" text-anchor="end">01</text>
+</g>
+</svg>
