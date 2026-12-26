@@ -43,4 +43,6 @@ Two student teams I mentor are in the SBI Youth Ideathon final round, top 120. I
 
 [Portfolio](https://keshav-portfolio-vert.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/keshav-dev) · [EditsEasy](https://editseasy.com) · [HIKAT](https://hikat.xyz)
 
+---
+
 <sub>Bengaluru, India</sub>
