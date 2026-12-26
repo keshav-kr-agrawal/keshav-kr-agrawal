@@ -9,20 +9,18 @@
 .lede{font-size:30px;font-style:italic;letter-spacing:.1px;fill:#D2C8B6}
 .num{font-size:46px;letter-spacing:-1.2px;fill:#F4EFE4}
 .lab{font-size:12.5px;letter-spacing:2.6px;fill:#9A8E7C}
-@keyframes draw{from{stroke-dashoffset:88}to{stroke-dashoffset:0}}
-@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-.bar{stroke-dasharray:88;animation:draw 720ms cubic-bezier(.2,.7,.2,1) 120ms both}
-.r1{animation:rise 520ms ease-out 380ms both}
-.r2{animation:rise 520ms ease-out 470ms both}
-.r3{animation:rise 520ms ease-out 560ms both}
-@media (prefers-reduced-motion:reduce){.bar,.r1,.r2,.r3{animation:none}}
+@keyframes rise{from{transform:translateY(6px)}to{transform:translateY(0)}}
+.r1{animation:rise 560ms cubic-bezier(.2,.7,.2,1) 160ms both}
+.r2{animation:rise 560ms cubic-bezier(.2,.7,.2,1) 250ms both}
+.r3{animation:rise 560ms cubic-bezier(.2,.7,.2,1) 340ms both}
+@media (prefers-reduced-motion:reduce){.r1,.r2,.r3{animation:none}}
 </style></defs>
 <rect width="1200" height="500" fill="#14120F"/>
 <text class="mono m" x="64" y="52">THIRD-YEAR CSE &#183; BANGALORE INSTITUTE OF TECHNOLOGY</text>
 <text class="mono m" x="1136" y="52" text-anchor="end">BENGALURU, IN</text>
 <line x1="64" y1="70" x2="1136" y2="70" stroke="#37322A" stroke-width="1"/>
 <text class="serif name" x="64" y="208">Keshav <tspan font-style="italic">Agrawal</tspan></text>
-<line class="bar" x1="64" y1="236" x2="152" y2="236" stroke="#E4633F" stroke-width="3"/>
+<line x1="64" y1="236" x2="152" y2="236" stroke="#E4633F" stroke-width="3"/>
 <text class="serif lede" x="64" y="294">I build AI products and take them to the stage.</text>
 <text class="serif lede" x="64" y="330">EditsEasy today, a new deadline tomorrow.</text>
 <line x1="64" y1="374" x2="1136" y2="374" stroke="#37322A" stroke-width="1"/>
