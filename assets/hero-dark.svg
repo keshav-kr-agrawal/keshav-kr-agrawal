@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
 <title id="t">Keshav Kumar Agrawal</title>
 <desc id="d">Third-year CSE at Bangalore Institute of Technology, Bengaluru. 20 wins, 11 of them hackathons. Builds EditsEasy, an AI video editor. Competes as team Codekrafters.</desc>
 <defs><style>
@@ -17,7 +17,7 @@
 .r3{animation:rise 520ms ease-out 560ms both}
 @media (prefers-reduced-motion:reduce){.bar,.r1,.r2,.r3{animation:none}}
 </style></defs>
-<rect width="1200" height="480" fill="#14120F"/>
+<rect width="1200" height="500" fill="#14120F"/>
 <text class="mono m" x="64" y="52">THIRD-YEAR CSE &#183; BANGALORE INSTITUTE OF TECHNOLOGY</text>
 <text class="mono m" x="1136" y="52" text-anchor="end">BENGALURU, IN</text>
 <line x1="64" y1="70" x2="1136" y2="70" stroke="#37322A" stroke-width="1"/>
