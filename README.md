@@ -13,8 +13,8 @@ I'm in my third year of CSE at Bangalore Institute of Technology. I build AI pro
 <td>An AI-directed video editor. Your raw take in, an After Effects-grade edit out, directed by the AI you already use.</td>
 </tr>
 <tr>
-<td width="150" valign="top"><a href="https://hikat.xyz"><strong>HIKAT</strong></a><br><sub>small tools</sub></td>
-<td>The shelf where the smaller builds live: business tools, dashboards and dev utilities, all live.</td>
+<td width="150" valign="top"><strong>HIKAT</strong><br><sub>small tools</sub></td>
+<td>The shelf where the smaller builds live: business tools, dashboards and dev utilities.</td>
 </tr>
 <tr>
 <td width="150" valign="top"><a href="https://sparsh-mukthi.vercel.app"><strong>Sparsh Mukthi</strong></a><br><sub>accessibility</sub></td>
@@ -41,7 +41,7 @@ Two student teams I mentor are in the SBI Youth Ideathon final round, top 120. I
 
 ## 04 · Elsewhere
 
-[Portfolio](https://keshav-portfolio-vert.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/keshav-dev) · [EditsEasy](https://editseasy.com) · [HIKAT](https://hikat.xyz)
+[Portfolio](https://keshav-portfolio-vert.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/keshav-dev) · [EditsEasy](https://editseasy.com)
 
 ---
 
