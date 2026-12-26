@@ -28,7 +28,7 @@ I'm in my third year of CSE at Bangalore Institute of Technology. I build AI pro
 
 ## 02 · The record
 
-20 wins, 11 of them hackathons, by my own count. The ones with a story behind them:
+20 wins, 11 of them hackathons, by my own count. A few that matter most:
 
 - **wHACKiest 2026**, MCP Track winners at MSRIT with Codekrafters. EditsEasy went live on that stage.
 - **Aventus 3.0**, champions at DSCE with Codekrafters.
