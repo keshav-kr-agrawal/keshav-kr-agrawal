@@ -9,19 +9,19 @@ I'm in my third year of CSE at Bangalore Institute of Technology. I build AI pro
 
 <table>
 <tr>
-<td width="150" valign="top"><a href="https://editseasy.com"><strong>EditsEasy</strong></a></td>
+<td width="150" valign="top"><a href="https://editseasy.com"><strong>EditsEasy</strong></a><br><sub>AI video</sub></td>
 <td>An AI-directed video editor. Your raw take in, an After Effects-grade edit out, directed by the AI you already use.</td>
 </tr>
 <tr>
-<td width="150" valign="top"><a href="https://hikat.xyz"><strong>HIKAT</strong></a></td>
+<td width="150" valign="top"><a href="https://hikat.xyz"><strong>HIKAT</strong></a><br><sub>small tools</sub></td>
 <td>The shelf where the smaller builds live: business tools, dashboards and dev utilities, all live.</td>
 </tr>
 <tr>
-<td width="150" valign="top"><a href="https://sparsh-mukthi.vercel.app"><strong>Sparsh Mukthi</strong></a></td>
+<td width="150" valign="top"><a href="https://sparsh-mukthi.vercel.app"><strong>Sparsh Mukthi</strong></a><br><sub>accessibility</sub></td>
 <td>Hands-free control of a computer. Hand gestures and voice stand in for the keyboard and mouse, built for people who can't use either.</td>
 </tr>
 <tr>
-<td width="150" valign="top"><a href="https://dragontank-nbza.vercel.app"><strong>Dragon Tank</strong></a></td>
+<td width="150" valign="top"><a href="https://dragontank-nbza.vercel.app"><strong>Dragon Tank</strong></a><br><sub>simulation</sub></td>
 <td>A pitch room that fights back. Six AI mentors cross-examine a student's project and score it against a fixed rubric.</td>
 </tr>
 </table>
